@@ -14,7 +14,7 @@ export default function Home({}) {
         <h1>
           Next.js Feature Test App
         </h1>
-        <p>This app contains a handful of pages. Each page implements a specific Next.js feature. Deploy this app. Then select a test below to check if the feature works.</p>
+        <p>This app contains a handful of pages. Each page implements a specific Next.js feature. Deploy this app. Then select a test below to check if the feature works. (HACKED)</p>
         <hr />
       </header>
       <section>
